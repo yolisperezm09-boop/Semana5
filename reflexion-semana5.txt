@@ -1,0 +1,9 @@
+Cómo podrían las APIs ayudar a que las comunidades compartan información, reportes o alertas de manera organizada?
+
+Con las Api podemos organizar y distribuir informacion comunitaria de diferentes maneras 
+ya que esta nos permite generar desde una alerta comunitaria hasta reposrtes de manera automatica
+y ordenanda, lo que nos facilita ahorro en tiempo de respuesta y efectividad ante una 
+situacion , presenatadole asi a la comunidad respuestas en tiempo real lo que nos garantiza transparencia
+y fortalecimiento en la comunidad.
+Realmente las Api es un beneficio para las comunidades porque las fortalece y les permite interracion y participacion.
+

@@ -1,0 +1,11 @@
+
+La ruta Api lo que hace principalmente es recibir la informacion enviada´por el usuario 
+para responder automaticamente mediante JSON,recibe y devuelve con el mismo mensaje para asegurarse 
+que llego corectamente .
+
+
+La aplicacion comunitaria nos podria facilitar una respuesta precisa en menos tiempo 
+ya que esto se da en tiempo real , con esto podriamos estar evitando hasta emergencias
+mediante las alertas que se mandarian directos en respuesta a los requerimientos, nos ayuda tambien a manimizar 
+algunos riesgos como seguridad, y otras necesidades de una comunidad .
+Con la aplicacion comunitaria estriamos devolviendo tranquilidad y seguridad a una comunidad.
